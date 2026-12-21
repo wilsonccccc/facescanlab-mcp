@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ShuanggeAI/facescanlab-mcp",
+  "title": "FaceScan Lab — 478-Landmark Anthropometry & Styling MCP",
+  "description": "Classify face shape, 1.618 golden ratio, FWHR, canthal tilt & symmetry from measurements.",
+  "repository": {
+    "url": "https://github.com/ShuanggeAI/facescanlab-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://facescanlab.com/developers",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://facescanlab.com/api/mcp"
+    }
+  ]
+}
