@@ -1,5 +1,7 @@
 # FaceScan Lab — Remote Streamable-HTTP MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/facescanlab-com-developers-d2156c4b/badge.svg)](https://www.tensorblock.co/mcp/servers/facescanlab-com-developers-d2156c4b)
+
 Stateless, zero-authentication, read-only **Model Context Protocol (MCP)** server for craniofacial anthropometry, face-shape classification, classical 1.618 Golden Ratio (Phi) evaluation, Facial Width-to-Height Ratio (FWHR), roll-compensated canthal tilt degrees, and bilateral facial symmetry math.
 
 - **Remote Streamable-HTTP Endpoint** — https://facescanlab.com/api/mcp
